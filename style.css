@@ -1,0 +1,168 @@
+* {
+    padding: 0px;
+    margin: 0px;
+}
+
+p {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  /* font-weight: 0; */
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+
+/* For Link Format CSS */
+ul li a {
+    text-decoration: none;
+}
+
+ul li {
+    list-style-type: none;
+} /* End of Link Format CSS */
+
+
+#main-div{
+    /* background-color: rgba(47, 48, 50, 0.792); */
+    width: 100%;
+    margin: auto;
+}
+
+/* Nav Section CSS */
+#nav-section{
+    /* background-color: rgba(17, 75, 168, 0.903); */
+    width: 90%;
+    height: 65px;
+    margin: auto;
+}
+
+.nav-section-one ul {
+    display: flex; /* flex Properties */
+    justify-content: flex-end;/* flex Properties */
+}
+
+
+
+.nav-section-one ul a {
+    color: black;
+    font-size: 20px;
+    padding: 16px 10px;
+    margin: 0px 14px;
+    line-height: 60px;
+}
+
+i{
+    font-size: 25px;
+}
+
+.nav-section-one ul a:hover{
+    background-color: white;
+    color: black;
+    border-bottom: 5px solid red;
+} /* End of Nav CSS */
+
+/* Home Page Css */
+#home-page {
+    width: 80%;
+    /* height: 600px; */
+    /* border: 3px solid green; */
+    margin: auto;
+    padding-top: 50px;
+    /* flex Properties */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#home-page p, #home-page h1, #home-page h4{
+    /* color: white; */
+    padding: 15px;
+}
+
+#home-page p {
+    font-size: 20px;
+    line-height: 35px;
+    text-align: justify;
+}
+
+#home-page h1 {
+    font-size: 100px;
+}
+
+#home-page h4 {
+    font-size: 35px;
+}
+
+.home-page-section-one {
+    /* border: 2px solid blue; */
+    width: 50%;
+    /* margin: 20px 20px 20px 20px; */
+    padding: 25px 20px 10px 20px;
+}
+
+.home-page-section-two {
+    /* border: 2px solid yellow; */
+    width: 30%; 
+    margin: 20px 20px 20px 20px;
+    padding: 25px 20px 10px 20px;
+}
+
+.home-page-section-two img {
+    width: 100%;
+    height: 70%;
+    border-radius: 50%;
+}
+/* End of Home Page Css */
+
+/* About Me Css */
+#about-me {
+    width: 80%;
+    /* height: 600px; */
+    /* border: 3px solid green; */
+    margin: auto;
+    padding-top: 50px;
+    /* flex Properties */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#about-me p, #about-me h1, #about-me h4{
+    /* color: white; */
+    padding: 15px;
+}
+
+#about-me p {
+    font-size: 20px;
+    line-height: 35px;
+    text-align: justify;
+}
+
+#about-me h1 {
+    font-size: 100px;
+}
+
+#about-me h4 {
+    font-size: 35px;
+}
+
+.about-me-section-one {
+    /* border: 2px solid blue; */
+    width: 50%;
+    /* margin: 20px 20px 20px 20px; */
+    padding: 25px 20px 10px 20px;
+}
+
+.about-me-section-two {
+    /* border: 2px solid yellow; */
+    width: 30%; 
+    margin: 20px 20px 20px 20px;
+    padding: 25px 20px 10px 20px;
+}
+
+.about-me-section-two img {
+    width: 100%;
+    height: 70%;
+    border-radius: 50%;
+}
